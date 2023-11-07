@@ -14,10 +14,15 @@
 
 ### サーバー運用
 * chat layer server
+
   チャットレイヤ
+
 * beta server
+
   AI秘書のインタフェース
+
 * context observer server
+
   コンテキストリソースの監視、更新情報の受付を行うサーバー
 
 ### インスタンスID
