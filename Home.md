@@ -14,19 +14,17 @@
 * AWSを使用
 
 ### サーバー運用
-* chat layer server
+* チャットレイヤーサーバー
 
-  チャットレイヤ
+* 開発用サーバー
 
-* beta server
-
-  AI秘書のインタフェース
+  β版の公開を行っている
 
 * context observer server
 
   コンテキストリソースの監視、更新情報の受付を行うサーバー
 
 ### インスタンスID
-* chat layer server: i-07e1cd3a24c55db3a
-* beta server: i-048761a8937396a73
+* チャットレイヤーサーバー: i-07e1cd3a24c55db3a
+* 開発用サーバー: i-048761a8937396a73
 * context observer server: i-048761a8937396a73
